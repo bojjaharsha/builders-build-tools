@@ -1,0 +1,12 @@
+# Maven build outputs (matches target/ inside every module)
+target/
+dependency-reduced-pom.xml
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
